@@ -3,11 +3,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Trade With Zerox | Official VIP Hub</title>
-    
-    <!-- Single Lightweight Font for Instant Loading -->
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet">
-    
+    <title>Trade With Zerox | Pocket Option Official Hub</title>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+
     <!-- Meta Pixel Code -->
     <script>
     !function(f,b,e,v,n,t,s)
@@ -27,356 +25,217 @@
     <!-- End Meta Pixel Code -->
 
     <style>
-        /* === CORE RESET & FAST RENDERING === */
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-            font-family: 'Outfit', sans-serif;
-            -webkit-font-smoothing: antialiased;
-        }
-
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Plus Jakarta Sans', sans-serif; -webkit-font-smoothing: antialiased; }
         body {
-            /* Cyber-Rose & Deep Emerald Palette */
-            background: radial-gradient(circle at 50% 10%, #2a081c 0%, #09040e 60%, #020c0a 100%);
-            color: #ffffff;
-            display: flex;
-            justify-content: center;
-            align-items: center;
+            background: linear-gradient(180deg, #eff6ff 0%, #dbeafe 100%);
+            color: #0f172a;
             min-height: 100vh;
-            padding: 24px 16px;
-            overflow-x: hidden;
-            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px 14px;
         }
-
-        /* Lightweight Dot Matrix Pattern */
-        body::before {
-            content: '';
-            position: absolute;
-            inset: 0;
-            background-image: radial-gradient(rgba(255, 42, 133, 0.12) 1px, transparent 1px), 
-                              radial-gradient(rgba(0, 245, 160, 0.08) 1px, transparent 1px);
-            background-size: 28px 28px;
-            background-position: 0 0, 14px 14px;
-            z-index: 0;
-            pointer-events: none;
-        }
-
-        /* === FLOATING QUOTEX & DOLLAR ELEMENTS (ZERO-LAG GPU ANIMATION) === */
-        .floating-arena {
-            position: fixed;
-            inset: 0;
-            overflow: hidden;
-            z-index: 0;
-            pointer-events: none;
-        }
-
-        .floater {
-            position: absolute;
-            opacity: 0.22;
-            animation: floatAround 10s ease-in-out infinite alternate;
-        }
-
-        .f-1 { top: 7%; left: 6%; animation-duration: 9s; }
-        .f-2 { top: 14%; right: 7%; animation-duration: 11s; animation-delay: -2s; }
-        .f-3 { top: 48%; left: 4%; animation-duration: 12s; animation-delay: -4s; }
-        .f-4 { top: 55%; right: 5%; animation-duration: 10s; animation-delay: -1s; }
-        .f-5 { bottom: 12%; left: 8%; animation-duration: 13s; animation-delay: -3s; }
-        .f-6 { bottom: 16%; right: 8%; animation-duration: 8s; animation-delay: -5s; }
-
-        @keyframes floatAround {
-            0% { transform: translateY(0px) rotate(0deg); }
-            50% { transform: translateY(-18px) rotate(8deg); }
-            100% { transform: translateY(10px) rotate(-8deg); }
-        }
-
-        /* === MAIN CARD CONTAINER === */
-        .main-card {
-            max-width: 440px;
+        .card {
+            max-width: 420px;
             width: 100%;
-            background: rgba(18, 10, 26, 0.75);
-            border: 1px solid rgba(255, 42, 133, 0.25);
-            border-radius: 26px;
-            padding: 26px 20px 22px;
+            background: #ffffff;
+            border: 1px solid #bfdbfe;
+            border-radius: 24px;
+            padding: 28px 22px 22px;
             text-align: center;
-            backdrop-filter: blur(12px);
-            -webkit-backdrop-filter: blur(12px);
-            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.6);
-            z-index: 1;
-            position: relative;
+            box-shadow: 0 20px 50px rgba(37, 99, 235, 0.12);
         }
-
-        /* === CIRCULAR PROFILE LOGO === */
-        .avatar-box {
-            position: relative;
-            width: 130px;
-            height: 130px;
-            margin: 0 auto 18px;
-            animation: fadeInDown 0.7s ease-out both;
-        }
-
-        .avatar-box::after {
-            content: '';
-            position: absolute;
-            top: -4px; left: -4px; right: -4px; bottom: -4px;
-            border-radius: 50%;
-            background: linear-gradient(135deg, #ff2a85, #00f5a0);
-            z-index: -1;
-            filter: blur(10px);
-            opacity: 0.7;
-            animation: pulseGlow 3s ease-in-out infinite alternate;
-        }
-
-        .avatar-img {
-            width: 130px;
-            height: 130px;
-            border-radius: 50%;
-            object-fit: cover;
-            border: 3px solid #ff2a85;
-            background-color: #120a1a;
-            display: block;
-        }
-
-        .live-pill {
-            position: absolute;
-            bottom: -6px;
-            left: 50%;
-            transform: translateX(-50%);
-            background: linear-gradient(90deg, #00f5a0, #00d9f5);
-            color: #051611;
-            font-size: 10px;
-            font-weight: 800;
-            padding: 3px 12px;
-            border-radius: 20px;
+        .verified-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            background: #eff6ff;
+            border: 1px solid #bfdbfe;
+            color: #1d4ed8;
+            font-size: 11px;
+            font-weight: 700;
             letter-spacing: 0.6px;
             text-transform: uppercase;
-            box-shadow: 0 4px 10px rgba(0, 245, 160, 0.4);
-            white-space: nowrap;
+            padding: 6px 14px;
+            border-radius: 999px;
+            margin-bottom: 18px;
         }
-
-        /* === BRAND HEADINGS === */
+        .live-dot {
+            width: 7px;
+            height: 7px;
+            border-radius: 50%;
+            background: #2563eb;
+            box-shadow: 0 0 8px rgba(37, 99, 235, 0.7);
+            animation: pulse 1.4s infinite;
+        }
+        @keyframes pulse {
+            0%, 100% { opacity: 1; transform: scale(1); }
+            50% { opacity: 0.4; transform: scale(0.85); }
+        }
+        .logo-wrap {
+            width: 104px;
+            height: 104px;
+            margin: 0 auto 14px;
+            padding: 3px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #2563eb 0%, #60a5fa 100%);
+            box-shadow: 0 10px 24px rgba(37, 99, 235, 0.22);
+        }
+        .logo-wrap img {
+            width: 100%;
+            height: 100%;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid #ffffff;
+            display: block;
+        }
         .title {
-            font-size: 26px;
+            font-size: 25px;
             font-weight: 800;
-            letter-spacing: 0.5px;
-            margin-top: 4px;
+            color: #0f172a;
+            letter-spacing: -0.3px;
             margin-bottom: 4px;
-            background: linear-gradient(90deg, #ffffff, #ffd1e6, #00f5a0);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-            animation: fadeIn 0.7s ease-out 0.1s both;
         }
-
+        .title span { color: #2563eb; }
         .subtitle {
             font-size: 13px;
-            color: #cbd5e1;
+            color: #64748b;
             font-weight: 600;
-            margin-bottom: 22px;
-            animation: fadeIn 0.7s ease-out 0.2s both;
+            margin-bottom: 20px;
         }
-
-        /* === TOP CTA BUTTON (INSTANT VISIBILITY & NATIVE CLICK) === */
         .cta-btn {
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            gap: 10px;
             width: 100%;
-            max-width: 340px;
-            margin: 0 auto 26px;
-            padding: 18px 24px;
-            background: linear-gradient(90deg, #ff2a85 0%, #ff6b00 50%, #ff2a85 100%);
-            background-size: 200% auto;
+            padding: 16px 18px;
+            border: none;
+            border-radius: 14px;
+            background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
             color: #ffffff;
-            font-size: 18px;
+            font-size: 15.5px;
             font-weight: 800;
-            text-decoration: none;
+            letter-spacing: 0.4px;
             text-transform: uppercase;
-            letter-spacing: 0.5px;
-            border-radius: 50px;
-            box-shadow: 0 10px 25px rgba(255, 42, 133, 0.4);
-            transition: transform 0.2s ease;
-            animation: fadeInUp 0.7s ease-out 0.3s both, shimmer 3s infinite linear;
-            border: 1px solid rgba(255, 255, 255, 0.2);
-        }
-
-        .cta-btn:active {
-            transform: scale(0.98);
-        }
-
-        /* === 2x2 BENTO PERKS GRID === */
-        .bento-grid {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 10px;
-            margin-bottom: 22px;
-            text-align: left;
-            animation: fadeInUp 0.7s ease-out 0.4s both;
-        }
-
-        .bento-item {
-            background: rgba(255, 255, 255, 0.04);
-            border: 1px solid rgba(255, 255, 255, 0.08);
-            padding: 12px;
-            border-radius: 16px;
-            display: flex;
-            align-items: center;
-            gap: 10px;
-        }
-
-        .bento-icon {
-            min-width: 34px;
-            height: 34px;
-            border-radius: 10px;
-            background: rgba(255, 42, 133, 0.15);
-            border: 1px solid rgba(255, 42, 133, 0.3);
             display: flex;
             align-items: center;
             justify-content: center;
-            font-size: 16px;
+            gap: 10px;
+            cursor: pointer;
+            box-shadow: 0 10px 24px rgba(37, 99, 235, 0.35);
+            transition: transform 0.15s ease, box-shadow 0.15s ease;
+            margin-bottom: 22px;
         }
+        .cta-btn:hover { box-shadow: 0 14px 30px rgba(37, 99, 235, 0.45); }
+        .cta-btn:active { transform: scale(0.97); }
+        .cta-btn:disabled { opacity: 0.75; cursor: wait; }
+        .cta-btn svg { width: 20px; height: 20px; fill: #ffffff; flex-shrink: 0; }
 
-        .bento-text {
+        .features {
+            display: flex;
+            flex-direction: column;
+            gap: 9px;
+            margin-bottom: 20px;
+            text-align: left;
+        }
+        .feature-item {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding: 11px 14px;
+            border-radius: 12px;
+            background: #f8fafc;
+            border: 1px solid #e2e8f0;
             font-size: 13px;
-            font-weight: 700;
-            color: #f1f5f9;
-            line-height: 1.25;
+            font-weight: 600;
+            color: #1e293b;
         }
-
-        .bento-text span {
-            display: block;
-            font-size: 10.5px;
-            color: #94a3b8;
-            font-weight: 500;
-            margin-top: 2px;
+        .check-badge {
+            width: 24px;
+            height: 24px;
+            border-radius: 50%;
+            background: #dbeafe;
+            color: #1d4ed8;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 12px;
+            font-weight: 800;
+            flex-shrink: 0;
         }
-
-        /* === DISCLAIMER === */
         .disclaimer {
             font-size: 10px;
             color: #64748b;
             line-height: 1.5;
-            border-top: 1px solid rgba(255, 255, 255, 0.07);
+            border-top: 1px solid #e2e8f0;
             padding-top: 14px;
-            animation: fadeIn 0.8s ease-out 0.5s both;
-        }
-
-        /* === ANIMATIONS === */
-        @keyframes fadeInDown {
-            from { opacity: 0; transform: translateY(-18px); }
-            to { opacity: 1; transform: translateY(0); }
-        }
-        @keyframes fadeInUp {
-            from { opacity: 0; transform: translateY(18px); }
-            to { opacity: 1; transform: translateY(0); }
-        }
-        @keyframes fadeIn {
-            from { opacity: 0; }
-            to { opacity: 1; }
-        }
-        @keyframes pulseGlow {
-            from { opacity: 0.45; transform: scale(0.97); }
-            to { opacity: 0.85; transform: scale(1.03); }
-        }
-        @keyframes shimmer {
-            0% { background-position: 0% 50%; }
-            100% { background-position: 200% 50%; }
         }
     </style>
 </head>
 <body>
 
-    <!-- SCATTERED FLOATING QUOTEX & DOLLAR GRAPHICS -->
-    <div class="floating-arena">
-        <!-- Dollar Note 1 -->
-        <div class="floater f-1" style="top: 7%; left: 6%;">
-            <svg width="56" height="32" viewBox="0 0 56 32" fill="none">
-                <rect x="1" y="1" width="54" height="30" rx="5" fill="#062e1e" stroke="#00f5a0" stroke-width="2"/>
-                <circle cx="28" cy="16" r="8" stroke="#00f5a0" stroke-width="1.5"/>
-                <text x="28" y="20" fill="#00f5a0" font-size="12" font-weight="bold" text-anchor="middle">$</text>
-            </svg>
-        </div>
-        <!-- Quotex Badge 1 -->
-        <div class="floater f-2" style="top: 14%; right: 7%;">
-            <svg width="46" height="46" viewBox="0 0 46 46" fill="none">
-                <rect width="46" height="46" rx="12" fill="#180b29" stroke="#ff2a85" stroke-width="2"/>
-                <path d="M15 23L22 14L29 23L22 32L15 23Z" fill="#00f5a0"/>
-                <text x="23" y="27" fill="#ffffff" font-size="11" font-weight="800" text-anchor="middle">QX</text>
-            </svg>
-        </div>
-        <!-- Candlesticks -->
-        <div class="floater f-3" style="top: 48%; left: 4%;">
-            <svg width="44" height="48" viewBox="0 0 44 48" fill="none">
-                <line x1="10" y1="6" x2="10" y2="42" stroke="#ff2a85" stroke-width="2"/>
-                <rect x="6" y="14" width="8" height="18" rx="2" fill="#ff2a85"/>
-                <line x1="28" y1="2" x2="28" y2="38" stroke="#00f5a0" stroke-width="2"/>
-                <rect x="24" y="8" width="8" height="22" rx="2" fill="#00f5a0"/>
-            </svg>
-        </div>
-        <!-- Dollar Coin -->
-        <div class="floater f-4" style="top: 55%; right: 5%;">
-            <svg width="42" height="42" viewBox="0 0 42 42" fill="none">
-                <circle cx="21" cy="21" r="19" fill="#1f1605" stroke="#ffb800" stroke-width="2"/>
-                <text x="21" y="27" fill="#ffb800" font-size="18" font-weight="800" text-anchor="middle">$</text>
-            </svg>
-        </div>
-    </div>
-
-    <!-- MAIN CARD -->
-    <div class="main-card">
-        
-        <!-- CIRCLE PROFILE LOGO -->
-        <div class="avatar-box">
-            <img src="https://cdn.phototourl.com/member/2026-11-11-6805ee38-fd70-4a3f-add4-de7f6d566a70.jpg" alt="Trade With Zerox" class="avatar-img">
-            <div class="live-pill">● VIP SESSIONS LIVE</div>
+    <div class="card">
+        <div class="verified-pill">
+            <span class="live-dot"></span>
+            Pocket Option Live Signals
         </div>
 
-        <!-- BRANDING -->
-        <h1 class="title">Trade With Zerox</h1>
-        <p class="subtitle">Next-Gen Market Analysis & VIP Hub</p>
+        <div class="logo-wrap">
+            <img src="https://cdn.phototourl.com/member/2026-11-11-6805ee38-fd70-4a3f-add4-de7f6d566a70.jpg" alt="Trade With Zerox">
+        </div>
 
-        <!-- TOP CTA BUTTON (NATIVE REDIRECT & TRACKING) -->
-        <a id="join-telegram-btn" href="https://t.me/+SB2EcXdUeZs1ODA1" class="cta-btn">
-            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
-            Join Telegram Now
-        </a>
+        <h1 class="title">Trade With <span>Zerox</span></h1>
+        <p class="subtitle">Official Pocket Option Trading Community</p>
 
-        <!-- 2x2 BENTO PERKS -->
-        <div class="bento-grid">
-            <div class="bento-item">
-                <div class="bento-icon">🎯</div>
-                <div class="bento-text">Sureshot Setups<span>95%+ High Accuracy</span></div>
+        <button id="join-btn" class="cta-btn" type="button">
+            <svg viewBox="0 0 24 24"><path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg>
+            <span id="btn-text">Join Free Telegram Channel</span>
+        </button>
+
+        <div class="features">
+            <div class="feature-item">
+                <div class="check-badge">✓</div>
+                <div>Daily Pocket Option Sureshot Signals</div>
             </div>
-            <div class="bento-item">
-                <div class="bento-icon">💵</div>
-                <div class="bento-text">Loss Recovery<span>Daily Live Sessions</span></div>
+            <div class="feature-item">
+                <div class="check-badge">✓</div>
+                <div>Live OTC &amp; Real Market Sessions</div>
             </div>
-            <div class="bento-item">
-                <div class="bento-icon">📊</div>
-                <div class="bento-text">Free Signals<span>Real-Time Alerts</span></div>
+            <div class="feature-item">
+                <div class="check-badge">✓</div>
+                <div>VIP Compounding &amp; Strategy Guide</div>
             </div>
-            <div class="bento-item">
-                <div class="bento-icon">👑</div>
-                <div class="bento-text">VIP Community<span>100% Free Access</span></div>
+            <div class="feature-item">
+                <div class="check-badge">✓</div>
+                <div>Dedicated Loss Recovery Sessions</div>
             </div>
         </div>
 
-        <!-- MANDATORY DISCLAIMER -->
         <div class="disclaimer">
-            <p><strong>Disclaimer:</strong> This website is not a part of Facebook or Meta Platforms, Inc. Additionally, this site is NOT endorsed by Meta in any way. FACEBOOK is a trademark of Meta Platforms, Inc.</p>
-            <p style="margin-top: 6px;">Trading financial assets carries substantial risk of capital loss and is not suitable for everyone. All materials provided are for informational and community discussions only.</p>
+            <p><strong>Disclaimer:</strong> This website is not a part of Facebook or Meta Platforms, Inc. Not endorsed by Meta in any way.</p>
+            <p style="margin-top: 4px;">Trading binary options involves financial risk. Educational &amp; community purpose only.</p>
         </div>
-
     </div>
 
-    <!-- TRACKING SCRIPT: EXACT NATIVE EVENT TRACK -->
     <script>
-        document.getElementById('join-telegram-btn').addEventListener('click', function() {
-            // Fires Subscribe event immediately for Meta Engagement Ad
-            if (typeof fbq === 'function') {
-                fbq('track', 'Subscribe');
-            }
-        });
+        (function () {
+            const CHANNEL_URL = 'https://t.me/+SB2EcXdUeZs1ODA1';
+            const btn = document.getElementById('join-btn');
+            const btnText = document.getElementById('btn-text');
+            let clicked = false;
+
+            btn.addEventListener('click', function () {
+                if (clicked) return;
+                clicked = true;
+                btn.disabled = true;
+                btnText.textContent = 'Opening Telegram...';
+
+                if (typeof window.fbq === 'function') {
+                    window.fbq('track', 'Subscribe');
+                }
+
+                setTimeout(function () {
+                    window.location.href = CHANNEL_URL;
+                }, 300);
+            });
+        })();
     </script>
 
 </body>
